@@ -1,0 +1,6 @@
+{
+  "name": "Color Prediction Game",
+  "description": "An interactive, visually polished color prediction game with green, violet, red, big, small, and numbers 0-9. Features real-time counters, statistics, persistent simulated wallet, and live betting simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
